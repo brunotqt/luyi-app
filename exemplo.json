@@ -1,0 +1,133 @@
+{
+ "formato": 1,
+ "gerado": 1798619729.2546344,
+ "escritorio": "Silva & Souza (demonstração)",
+ "autores": [
+  "Ana",
+  "Beto"
+ ],
+ "coleta": {
+  "em_dia": true,
+  "alerta": null,
+  "ultima": 1798619729.2315428,
+  "horas_alarme": 30
+ },
+ "avisos": [],
+ "itens": [
+  {
+   "especie": "c",
+   "tipo": "prazo",
+   "data": "2026-12-27",
+   "ate": null,
+   "hora": "",
+   "titulo": "Mercado Boa Vista: juntar procuração",
+   "numero": "",
+   "tribunal": "",
+   "quem": [
+    "Ana"
+   ],
+   "observacao": "",
+   "cliente": ""
+  },
+  {
+   "especie": "c",
+   "tipo": "audiência",
+   "data": "2026-12-31",
+   "ate": null,
+   "hora": "14:00",
+   "titulo": "Padaria Aurora x Frio Forte: audiência de instrução por videoconferência",
+   "numero": "",
+   "tribunal": "",
+   "quem": [
+    "Ana"
+   ],
+   "observacao": "",
+   "cliente": ""
+  },
+  {
+   "especie": "c",
+   "tipo": "prazo",
+   "data": "2027-01-03",
+   "ate": null,
+   "hora": "",
+   "titulo": "Mercado Boa Vista: réplica",
+   "numero": "",
+   "tribunal": "",
+   "quem": [
+    "Ana"
+   ],
+   "observacao": "",
+   "cliente": ""
+  },
+  {
+   "especie": "c",
+   "tipo": "perícia",
+   "data": "2027-01-14",
+   "ate": null,
+   "hora": "09:30",
+   "titulo": "Vistoria no equipamento da Padaria Aurora",
+   "numero": "",
+   "tribunal": "",
+   "quem": [
+    "Ana"
+   ],
+   "observacao": "",
+   "cliente": ""
+  }
+ ],
+ "publicacoes": [
+  {
+   "tipo": "Intimação",
+   "publicada": "2026-12-25",
+   "data": "2027-02-12",
+   "confirmado": false,
+   "sigilosa": false,
+   "numero": "9999001-59.2026.8.11.9999",
+   "tribunal": "TJMT",
+   "orgao": "1ª VARA CÍVEL DE CIDADE EXEMPLO",
+   "classe": "PROCEDIMENTO COMUM CÍVEL",
+   "contraria": "FRIO FORTE REFRIGERAÇÃO LTDA.",
+   "quem": [
+    "Ana"
+   ],
+   "avisos": [
+    "Data estimada. Confira portarias de suspensão do tribunal e feriados locais antes de confiar nela."
+   ],
+   "resumo": "PUBLICAÇÃO FICTÍCIA. Processo: 9999001-59.2026.8.11.9999. AUTOR: FRIO FORTE REFRIGERAÇÃO LTDA. RÉU: PADARIA AURORA LTDA. Vistos. As partes dispensaram a audiência de conciliação. Fica a parte ré intimada, por suas advogadas, para apresentar contestação no prazo de 15 (quinze) dias, contados desta publicação, sob pena de revelia. Intimem-se.",
+   "cliente": "Padaria Aurora",
+   "prazos": [
+    "15 dias"
+   ]
+  }
+ ],
+ "clientes": [
+  {
+   "nome": "Padaria Aurora",
+   "area": "CÍVEL",
+   "processos": [
+    "9999001-59.2026.8.11.9999"
+   ],
+   "quem": []
+  },
+  {
+   "nome": "Mercado Boa Vista",
+   "area": "CÍVEL",
+   "processos": [],
+   "quem": []
+  }
+ ],
+ "processos": [
+  {
+   "numero": "9999001-59.2026.8.11.9999",
+   "tribunal": "TJMT",
+   "polo": "passivo",
+   "contraria": "FRIO FORTE REFRIGERAÇÃO LTDA.",
+   "quem": [
+    "Ana"
+   ],
+   "situacao": "",
+   "cliente": "Padaria Aurora"
+  }
+ ],
+ "andamentos": []
+}
