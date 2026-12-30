@@ -93,7 +93,7 @@ async function baixar() {
       throw new Error(navigator.onLine ? "Não consegui falar com o Dropbox. Tente de novo." : "Sem internet. A Lüyi precisa dela para buscar os dados.");
     }
     if (r.status === 401) { acesso = null; throw new Error("entrar"); }
-    if (r.status === 409) throw new Error("Conta ligada. Os dados chegam quando um computador do escritório refizer o painel.");
+    if (r.status === 409) throw Object.assign(new Error("Conta ligada. Os dados chegam quando um computador do escritório refizer o painel."), { calmo: true });
     if (!r.ok) throw new Error(`O Dropbox recusou o pedido (${r.status}). Tente de novo em instantes.`);
     return r.json();
   }
@@ -107,13 +107,13 @@ async function sair() {
 }
 
 // ------------------------------------------------------------------ telas
-function telaEntrada(aviso = "") {
+function telaEntrada(aviso = "", calmo = false) {
   $("#topo").replaceChildren(el("div", {}, el("h1", { textContent: "Lüyi" })));
   $("#abas").replaceChildren();
   const manter = el("input", { type: "checkbox" });
   $("#tela").replaceChildren(el("section", { className: "entrada" },
     el("img", { src: "icone-192.png", alt: "" }), el("h2", { textContent: "Lüyi" }),
-    aviso && el("p", { className: "faixa", textContent: aviso }),
+    aviso && el("p", { className: calmo ? "faixa calma" : "faixa", textContent: aviso }),
     CHAVE_DO_APP
       ? [el("p", { className: "fraco", textContent: "Consulta de prazos, audiências e publicações. Entre com o Dropbox do escritório." }),
          el("label", {}, manter, el("span", {}, "Manter conectado neste aparelho", el("span", { className: "fraco", style: "display:block", textContent: "Só em aparelho seu, com bloqueio de tela." }))),
@@ -137,8 +137,8 @@ async function carregar() {
     if (e.message === "entrar") { D = null; telaEntrada(); }
     else if (D) desenhar(e.message);
     else {
-      telaEntrada(e.message);
-      if (!demonstracao && guarda.ler("manter")) $(".entrada label").replaceWith(), $(".entrada .principal").replaceWith(el("button", { className: "principal", textContent: "Tentar de novo", onclick: carregar }));
+      telaEntrada(e.message, e.calmo);
+      if (!demonstracao && (acesso || guarda.ler("manter"))) $(".entrada label").replaceWith(), $(".entrada .principal").replaceWith(el("button", { className: "principal", textContent: "Tentar de novo", onclick: carregar }));
     }
   } finally { ocupado = false; }
 }

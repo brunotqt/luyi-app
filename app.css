@@ -20,6 +20,7 @@ h2 { font: 600 19px Georgia, serif; color: var(--titulo); margin: 20px 0 6px; } 
 .fraco { color: var(--fraco); font-size: 14px; margin: 4px 0; }
 .faixa { border: 2px solid var(--alerta); color: var(--alerta); border-radius: 10px; padding: 10px 12px; margin: 0 0 10px; font-size: 15px; }
 details, .cartao { background: var(--cartao); border: 1px solid var(--linha); border-left: 4px solid var(--marca); border-radius: 10px; margin: 0 0 8px; overflow-wrap: anywhere; }
+.faixa.calma { border-color: var(--fraco); color: var(--texto); }
 .passou { border-left-color: var(--alerta); }
 summary { padding: 11px 12px; min-height: 48px; cursor: pointer; list-style: none; } summary::-webkit-details-marker { display: none; }
 summary b { display: block; } summary span { display: block; font-size: 14px; color: var(--fraco); }
